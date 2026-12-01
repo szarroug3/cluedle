@@ -68,6 +68,37 @@ import case66 from "./case-66.js";
 import case67 from "./case-67.js";
 import case68 from "./case-68.js";
 import case69 from "./case-69.js";
+import case70 from "./case-70.js";
+import case71 from "./case-71.js";
+import case72 from "./case-72.js";
+import case73 from "./case-73.js";
+import case74 from "./case-74.js";
+import case75 from "./case-75.js";
+import case76 from "./case-76.js";
+import case77 from "./case-77.js";
+import case78 from "./case-78.js";
+import case79 from "./case-79.js";
+import case80 from "./case-80.js";
+import case81 from "./case-81.js";
+import case82 from "./case-82.js";
+import case83 from "./case-83.js";
+import case84 from "./case-84.js";
+import case85 from "./case-85.js";
+import case86 from "./case-86.js";
+import case87 from "./case-87.js";
+import case88 from "./case-88.js";
+import case89 from "./case-89.js";
+import case90 from "./case-90.js";
+import case91 from "./case-91.js";
+import case92 from "./case-92.js";
+import case93 from "./case-93.js";
+import case94 from "./case-94.js";
+import case95 from "./case-95.js";
+import case96 from "./case-96.js";
+import case97 from "./case-97.js";
+import case98 from "./case-98.js";
+import case99 from "./case-99.js";
+import case100 from "./case-100.js";
 
 export const cases = [
   case1,
@@ -139,4 +170,35 @@ export const cases = [
   case67,
   case68,
   case69,
+  case70,
+  case71,
+  case72,
+  case73,
+  case74,
+  case75,
+  case76,
+  case77,
+  case78,
+  case79,
+  case80,
+  case81,
+  case82,
+  case83,
+  case84,
+  case85,
+  case86,
+  case87,
+  case88,
+  case89,
+  case90,
+  case91,
+  case92,
+  case93,
+  case94,
+  case95,
+  case96,
+  case97,
+  case98,
+  case99,
+  case100,
 ];
